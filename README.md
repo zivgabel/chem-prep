@@ -11,3 +11,7 @@
 - `exams/*.json` – מבחנים לדוגמא (`EXAM_SPEC.md`); `python tools/build_exams.py` בונה את `docs/exam-*.html` ו-`docs/exams.html`
 - `python tools/build_formulas.py` – אוסף את כל תיבות הנוסחאות לדף `docs/formulas.html`
 - `docs/site.css`, `docs/site.js` – עיצוב וסקריפטים משותפים; `GUIDE_SPEC.md` – הנחיות לכתיבת פרקים
+
+## Licence
+
+Every page ends with a licence notice. After any build script run `python tools/license.py` last. Keep the text in line with `LICENSE`.
