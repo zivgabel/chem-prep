@@ -215,3 +215,5 @@ dialog.fzoom .fcard .fx{font-size:clamp(1.9rem,5vw,3rem)}
 dialog.fzoom .fvars{font-size:1.05rem}
 dialog.fzoom .close{position:absolute;top:8px;left:10px;z-index:2;border:0;background:var(--accent);color:var(--card);font-weight:800;border-radius:99px;padding:4px 12px;cursor:pointer;font-family:inherit}
 @media print{.fcard{break-inside:avoid;cursor:default}.fcard>.zoom{display:none}}
+/* phones: .long marks formulas wider than the screen; they may wrap */
+@media (max-width:700px){.f.long,p.f{white-space:normal}}
