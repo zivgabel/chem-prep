@@ -217,3 +217,10 @@ dialog.fzoom .close{position:absolute;top:8px;left:10px;z-index:2;border:0;backg
 @media print{.fcard{break-inside:avoid;cursor:default}.fcard>.zoom{display:none}}
 /* phones: .long marks formulas wider than the screen; they may wrap */
 @media (max-width:700px){.f.long,p.f{white-space:normal}}
+/* top bar arrows (site.js) */
+.topbar.arrows{display:flex;align-items:center;justify-content:center;padding-inline:4px}
+.topbar.arrows .in{flex:0 1 var(--wide);min-width:0;margin:0;padding-inline:6px}
+.navarr{flex:none;width:36px;height:36px;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.navarr[hidden]{display:none}
+.navarr:disabled{opacity:.3;cursor:default}
+.navarr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
